@@ -1,16 +1,5 @@
 # APB-Based-SPI-Master-IP-Core
 Design and Implementation of an APB-Based SPI Master IP Core using Verilog HDL
-<div align="center">
-
-![Verilog](https://img.shields.io/badge/HDL-Verilog-blue)
-![Protocol](https://img.shields.io/badge/Interface-AMBA%20APB-green)
-![Communication](https://img.shields.io/badge/Protocol-SPI-orange)
-![Domain](https://img.shields.io/badge/Domain-VLSI%20Design-purple)
-
-</div>
-
-
-# APB-Based SPI Master IP Core
 
 **A Verilog HDL-based SPI Master IP Core with an AMBA 3 APB Slave Interface.**
 
@@ -50,7 +39,7 @@ The SPI Master IP Core consists of multiple functional blocks integrated through
 
 ### Block Diagram
 
-![APB-Based SPI Master Block Diagram](Design%20Architecture/YOUR_BLOCK_DIAGRAM_FILENAME.png)
+![APB-Based SPI Master Block Diagram]([Design%20Architecture/YOUR_BLOCK_DIAGRAM_FILENAME.png](https://github.com/pranalinandre29-glitch/APB-Based-SPI-Master-IP-Core/blob/main/Design%20Architecture/APB_SPI_Master_Block_Diagram.png))
 
 *Figure 1: Hand-drawn architecture of the APB-Based SPI Master IP Core.*
 
@@ -128,27 +117,24 @@ The simulation test scenario verifies SPI serial data transmission and reception
 
 #### Top-Level Simulation
 
-![Top Level Waveform](Simulation_Results/YOUR_TOP_LEVEL_WAVEFORM.png)
+![Top Level Waveform](Simulation_Results/SPI_Master_Top.png)
 
 #### APB Bus Transactions
 
-![APB Bus Waveform](Simulation_Results/YOUR_APB_WAVEFORM.png)
-
-#### APB Register Operations
-
-![APB Register Waveform](Simulation_Results/YOUR_REGISTER_WAVEFORM.png)
+![APB Bus Waveform](Simulation_Results/APB_Slave_1.png)
+![APB Bus Waveform](Simulation_Results/APB_Slave_2.png)
 
 #### Baud Rate Generator
 
-![Baud Generator Waveform](Simulation_Results/YOUR_BAUD_WAVEFORM.png)
+![Baud Generator Waveform](Simulation_Results/Baud_generator.png)
 
 #### Shift Register
 
-![Shift Register Waveform](Simulation_Results/YOUR_SHIFT_REGISTER_WAVEFORM.png)
+![Shift Register Waveform](Simulation_Results/Shift_reg.png)
 
 #### Slave Select
 
-![Slave Select Waveform](Simulation_Results/YOUR_SLAVE_SELECT_WAVEFORM.png)
+![Slave Select Waveform](Simulation_Results/Slave_Select.png)
 
 ## 7. Tools and Technologies
 
