@@ -38,7 +38,7 @@ The SPI Master IP Core consists of multiple functional blocks integrated through
 
 ### Block Diagram
 
-![APB-Based SPI Master Block Diagram]([Design Architecture/APB_SPI_Master_Block_Diagram.png.png))
+![APB-Based SPI Master Block Diagram](APB_SPI_Master_Block_Diagram.png)
 
 *Figure 1: Hand-drawn architecture of the APB-Based SPI Master IP Core.*
 
