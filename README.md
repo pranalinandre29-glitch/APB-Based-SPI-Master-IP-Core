@@ -118,7 +118,9 @@ The design was simulated using **ModelSim**.
 
 ### 7.1 SPI Master Top-Level Waveform
 
-![SPI Master Top-Level Waveform](./Simulation_Results/SPI_Master_Top.png)
+### 7.1 SPI Master Top-Level Waveform
+
+![SPI Master Top-Level Waveform](https://raw.githubusercontent.com/pranalinandre29-glitch/APB-Based-SPI-Master-IP-Core/main/Simulation_Results/SPI_Master_Top.png)
 
 ### 7.2 APB Slave Waveform 1
 
