@@ -1,5 +1,4 @@
 # APB-Based-SPI-Master-IP-Core
-Design and Implementation of an APB-Based SPI Master IP Core using Verilog HDL
 
 **A Verilog HDL-based SPI Master IP Core with an AMBA 3 APB Slave Interface.**
 
@@ -39,7 +38,7 @@ The SPI Master IP Core consists of multiple functional blocks integrated through
 
 ### Block Diagram
 
-![APB-Based SPI Master Block Diagram]([Design%20Architecture/YOUR_BLOCK_DIAGRAM_FILENAME.png](https://github.com/pranalinandre29-glitch/APB-Based-SPI-Master-IP-Core/blob/main/Design%20Architecture/APB_SPI_Master_Block_Diagram.png))
+![APB-Based SPI Master Block Diagram]([APB_SPI_Master_Block_Diagram.png))
 
 *Figure 1: Hand-drawn architecture of the APB-Based SPI Master IP Core.*
 
@@ -126,7 +125,7 @@ The simulation test scenario verifies SPI serial data transmission and reception
 
 #### Baud Rate Generator
 
-![Baud Generator Waveform](Simulation_Results/Baud_generator.png)
+![Baud Generator Waveform](Simulation_Results/baud_generator.png)
 
 #### Shift Register
 
@@ -204,11 +203,6 @@ APB-Based-SPI-Master-IP-Core/
 - Additional functional test scenarios.
 - Further RTL optimization.
 - Additional synthesis and timing analysis.
-
-## 13. References
-
-1. [AMBA APB Protocol Specification – Arm](https://developer.arm.com/documentation/ihi0024/latest/)
-2. SPI Block Guide V03.06 – Motorola, Document S12SPIV3/D.
 
 ## 14. Author
 
