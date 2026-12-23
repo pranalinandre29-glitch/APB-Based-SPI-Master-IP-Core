@@ -130,7 +130,7 @@ The simulation test scenario verifies SPI serial data transmission and reception
 
 #### 6.3 Baud Rate Generator
 
-![Baud Generator Waveform](Simulation_Results/baud_generator.png)
+![Baud Generator Waveform](Simulation_Results/Baud_genrator.png)
 
 #### 6.4 Shift Register
 
@@ -212,10 +212,6 @@ APB-Based-SPI-Master-IP-Core/
 - Further RTL optimization.
 - Additional synthesis and timing analysis.
 
-## 13. References
-
-1. [AMBA APB Protocol Specification – Arm](https://developer.arm.com/documentation/ihi0024/latest/)
-2. SPI Block Guide V03.06 – Motorola, Document S12SPIV3/D.
 
 ## 14. Author
 
