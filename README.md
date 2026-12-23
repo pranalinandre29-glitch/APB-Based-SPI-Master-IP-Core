@@ -6,164 +6,148 @@
 [![Interface](https://img.shields.io/badge/Interface-AMBA%203%20APB-orange)](https://developer.arm.com/Architectures/AMBA)
 [![Simulation](https://img.shields.io/badge/Simulation-ModelSim-green)](https://www.intel.com/content/www/us/en/software/programmable/quartus-prime/model-sim.html)
 [![Project Status](https://img.shields.io/badge/Status-Completed-success)](https://github.com/pranalinandre29-glitch/APB-Based-SPI-Master-IP-Core)
-
----
-
+ 
 ## 1. Project Overview
 
-The **APB-Based SPI Master IP Core** is a digital design project developed using Verilog HDL. It integrates an SPI Master controller with an AMBA 3 APB slave interface for register-based configuration and control.
+The **APB-Based SPI Master IP Core** is designed using Verilog HDL. It implements an SPI Master with an AMBA 3 APB slave interface.
 
-The APB interface provides access to internal control, status, baud-rate, and data registers. The SPI Master controller manages serial data transmission and reception through MOSI and MISO signals.
-
-The design follows a modular RTL architecture, with separate modules for APB communication, baud-rate generation, shift-register operations, and slave selection.
-
-**Top-Level Module:** `SPI_master`
+The APB interface allows a processor to configure and control SPI communication through internal registers. The SPI Master supports serial data transmission and reception with an external SPI slave device.
 
 ## 2. Key Features
 
-- AMBA 3 APB slave interface.
-- Five 8-bit registers.
-- Programmable SPI clock divider.
-- SCLK divisor range from 2 to 2048.
-- Configurable Clock Polarity (CPOL).
-- Configurable Clock Phase (CPHA).
-- Configurable bit order (LSBFE).
-- 8-bit serial data transmission and reception.
-- MOSI and MISO communication.
-- Run, wait, and stop modes.
+- AMBA 3 APB Slave Interface
+- SPI Master Communication
+- Configurable Clock Polarity (CPOL)
+- Configurable Clock Phase (CPHA)
+- Configurable Bit Order (LSB First / MSB First)
+- 8-bit Data Transmission and Reception
+- Programmable Baud Rate Generator
+- Internal Register-Based Configuration
+- Verilog HDL Design
+- Functional Simulation using ModelSim
 
 ## 3. Design Architecture
 
-The SPI Master IP Core consists of multiple functional blocks integrated through the top-level module.
+The SPI Master IP consists of the following main blocks:
+
+1. APB Slave Interface
+2. SPI Master Controller
+3. Baud Rate Generator
+4. Shift Register Block
+5. Slave Select Logic
 
 ### Block Diagram
 
-![APB-Based SPI Master Block Diagram](Design%20Architecture/APB_SPI_Master_Block_Diagram.png)
+![APB-Based SPI Master Block Diagram](./Design%20Architecture/APB_SPI_Master_Block_Diagram.png)
 
-*Figure 1: Hand-drawn architecture of the APB-Based SPI Master IP Core.*
+## 4. RTL Design Modules
 
-### Functional Block Description
-
-| Block | Description |
+| File Name | Description |
 |---|---|
-| SPI Master | Top-level module integrating the functional blocks. |
-| APB Slave | Handles APB transactions and register operations. |
-| Baud Generator | Generates SPI clock (SCLK) and transfer strobes. |
-| Shift Register | Handles parallel-to-serial and serial-to-parallel data conversion. |
-| Slave Select | Controls the slave select signal and transfer status. |
-
-## 4. RTL Module Description
-
-| RTL Module | Function |
-|---|---|
-| `SPI_master` | Top-level integration module |
-| `APB_slave` | APB interface and register control |
-| `Baud_genrator` | SPI baud-rate and clock generation |
-| `Slave_Select` | Slave selection control |
-| `Shift_Reg` | Serial data transmission and reception |
+| `APB_slave.v` | APB slave interface |
+| `SPI_master.v` | Top-level SPI master module |
+| `baud_genrator.v` | Baud rate generation |
+| `shift_reg_block.v` | Serial data shifting |
+| `slave_select.v` | Slave selection logic |
 
 ## 5. Register Map
 
-The APB interface provides access to the following registers:
+| Address | Register | Access |
+|---|---|---|
+| 0x0 | CR1 | Read / Write |
+| 0x1 | CR2 | Read / Write |
+| 0x2 | BR | Read / Write |
+| 0x3 | SR | Read Only |
+| 0x5 | DR | Read / Write |
 
-| Address | Register | Access | Reset Value | Description |
-|---|---|---|---|---|
-| `0x0` | CR1 | R/W | `0x04` | SPI control register 1 |
-| `0x1` | CR2 | R/W | `0x00` | SPI control register 2 |
-| `0x2` | BR | R/W | `0x00` | Baud-rate configuration |
-| `0x3` | SR | R | `0x20` | SPI status register |
-| `0x5` | DR | R/W | `0x00` | Transmit and receive data |
+### 5.1 Control Register 1 (CR1)
 
-### Register Bit Description
+CR1 is used to configure SPI communication.
 
-- **CR1:** SPIE, SPE, SPTIE, MSTR, CPOL, CPHA, SSOE, LSBFE.
-- **CR2:** MODFEN, BIDIROE, SPISWAI, SPC0.
-- **BR:** SPPR and SPR baud-rate prescaler fields.
-- **SR:** SPIF, SPTEF and MODF status flags.
-- **DR:** SPI transmit and receive data.
+- SPIE – SPI Interrupt Enable
+- SPE – SPI Enable
+- SPTIE – SPI Transmit Interrupt Enable
+- MSTR – Master Mode Select
+- CPOL – Clock Polarity
+- CPHA – Clock Phase
+- SSOE – Slave Select Output Enable
+- LSBFE – LSB First Enable
 
-### SPI Clock Equation
+### 5.2 Control Register 2 (CR2)
 
-The SPI clock is generated using the programmed baud-rate prescaler:
+- MODFEN – Mode Fault Enable
+- BIDIROE – Bidirectional Output Enable
+- SPISWAI – SPI Stop in Wait Mode
+- SPC0 – SPI Pin Control
 
-`SCLK = PCLK / ((SPPR + 1) * 2^(SPR + 1))`
+### 5.3 Baud Rate Register (BR)
+
+The baud rate register controls the SPI clock frequency.
+
+- SPPR – Serial Prescaler
+- SPR – Serial Rate
+
+### 5.4 Status Register (SR)
+
+- SPIF – SPI Transfer Complete Flag
+- SPTEF – SPI Transmit Buffer Empty Flag
+- MODF – Mode Fault Flag
+
+### 5.5 Data Register (DR)
+
+The data register is used for transmitting and receiving SPI data.
+
+## 6. Baud Rate Calculation
+
+The SPI clock frequency is calculated using:
+
+\[
+SCLK = \frac{PCLK}{(SPPR+1)\times 2^{(SPR+1)}}
+\]
 
 Where:
 
-- `PCLK` = APB clock.
-- `SPPR` = SPI baud-rate prescaler.
-- `SPR` = SPI baud-rate selection field.
+- SCLK = SPI Clock
+- PCLK = Peripheral Clock
+- SPPR = Prescaler Value
+- SPR = Rate Value
 
-## 6. Simulation and Functional Verification
+## 7. Simulation Results
 
-The design was simulated using **ModelSim** with a Verilog testbench.
+The design was simulated using **ModelSim**.
 
-### Simulation Test Scenario
+### 7.1 SPI Master Top-Level Waveform
 
-| Parameter | Configuration |
-|---|---|
-| SPI Mode | Mode 3 |
-| CPOL | 1 |
-| CPHA | 1 |
-| Bit Order | LSB First |
-| Transmitted Data | `0xCD` |
-| Received Data | `0x55` |
-| Simulation Tool | ModelSim |
+![SPI Master Top-Level Waveform](./Simulation_Results/SPI_Master_Top.png)
 
-The simulation test scenario verifies SPI serial data transmission and reception through MOSI and MISO.
+### 7.2 APB Slave Waveform 1
 
-### Simulation Waveforms
+![APB Slave Waveform 1](./Simulation_Results/APB_Slave_1.png)
 
-#### 6.1 Top-Level Simulation
+### 7.3 APB Slave Waveform 2
 
-![Top Level Waveform](Simulation_Results/SPI_Master_Top.png)
+![APB Slave Waveform 2](./Simulation_Results/APB_Slave_2.png)
 
-#### 6.2 APB Bus Transactions
+### 7.4 Baud Rate Generator Waveform
 
-**APB Slave Waveform 1**
+![Baud Rate Generator Waveform](./Simulation_Results/Baud-genrator.png)
 
-![APB Bus Waveform 1](Simulation_Results/APB_Slave_1.png)
+### 7.5 Shift Register Waveform
 
-**APB Slave Waveform 2**
+![Shift Register Waveform](./Simulation_Results/Shift_reg.png)
 
-![APB Bus Waveform 2](Simulation_Results/APB_Slave_2.png)
+### 7.6 Slave Select Waveform
 
-#### 6.3 Baud Rate Generator
+![Slave Select Waveform](./Simulation_Results/Slave_Select.png)
 
-![Baud Generator Waveform](Simulation_Results/Baud_genrator.png)
+## 8. Tools and Technologies
 
-#### 6.4 Shift Register
+- **HDL:** Verilog
+- **Simulation Tool:** ModelSim
+- **Design Interface:** AMBA 3 APB
+- **Communication Protocol:** SPI
 
-![Shift Register Waveform](Simulation_Results/Shift_reg.png)
-
-#### 6.5 Slave Select
-
-![Slave Select Waveform](Simulation_Results/Slave_Select.png)
-
-## 7. Tools and Technologies
-
-| Tool / Technology | Purpose |
-|---|---|
-| Verilog HDL | RTL Design |
-| ModelSim | Functional Simulation |
-| AMBA 3 APB | Peripheral Bus Interface |
-| GitHub | Version Control and Project Documentation |
-| Lint Tool | RTL Lint Analysis |
-| Synthesis Tool | Logic Synthesis |
-
-## 8. Lint Analysis
-
-Lint analysis is performed to check RTL coding quality and identify potential design issues.
-
-The lint report is maintained in the `Lint_Reports` directory.
-
-## 9. Logic Synthesis
-
-Logic synthesis is performed to convert the RTL design into a gate-level representation.
-
-The synthesis reports are maintained in the `Synthesis_Reports` directory.
-
-## 10. Repository Structure
+## 9. Repository Structure
 
 ```text
 APB-Based-SPI-Master-IP-Core/
@@ -176,13 +160,13 @@ APB-Based-SPI-Master-IP-Core/
 │   └── slave_select.v
 │
 ├── Testbench/
-│   └── SPI_master_tb.v
+│   └── [Your actual testbench filename]
 │
 ├── Simulation_Results/
 │   ├── SPI_Master_Top.png
 │   ├── APB_Slave_1.png
 │   ├── APB_Slave_2.png
-│   ├── baud_generator.png
+│   ├── Baud-genrator.png
 │   ├── Shift_reg.png
 │   └── Slave_Select.png
 │
@@ -196,35 +180,29 @@ APB-Based-SPI-Master-IP-Core/
 └── README.md
 ```
 
-## 11. Project Status
+## 10. Project Status
 
 - [x] RTL Design
 - [x] Testbench Development
 - [x] Functional Simulation
-- [x] Lint Analysis
-- [x] Logic Synthesis
-- [x] Project Documentation
+- [x] Simulation Waveforms
+- [x] Block Diagram
+- [x] Lint Reports
+- [x] Synthesis Reports
 
-## 12. Future Improvements
+## 11. Future Enhancements
 
-- Extended verification across different SPI modes.
-- Additional functional test scenarios.
-- Further RTL optimization.
-- Additional synthesis and timing analysis.
+- SPI Slave Implementation
+- Advanced Verification using SystemVerilog
+- Functional Coverage Analysis
+- UVM-Based Verification
 
+## 12. Author
 
-## 14. Author
-
-**Pranali Jingonda Nandre**
+**Pranali Nandre**
 
 Electronics and Telecommunication Engineering
 
-**Technical Interests:** RTL Design | Verilog HDL | Digital Design | Functional Verification | VLSI Design
+**GitHub:** [pranalinandre29-glitch](https://github.com/pranalinandre29-glitch)
 
-**GitHub Profile:** [pranalinandre29-glitch](https://github.com/pranalinandre29-glitch)
-
-**Project Repository:** [APB-Based SPI Master IP Core](https://github.com/pranalinandre29-glitch/APB-Based-SPI-Master-IP-Core)
-
----
-
-*Designed and implemented using Verilog HDL as part of practical learning in RTL Design and VLSI Engineering.*
+**Project:** APB-Based SPI Master IP Core
