@@ -118,11 +118,7 @@ The design was simulated using **ModelSim**.
 
 ### 7.1 SPI Master Top-Level Waveform
 
-### 7.1 SPI Master Top-Level Waveform
-
-### 7.1 SPI Master Top-Level Waveform
-
-![SPI Master Top-Level Waveform](./Simulation_Results/SPI_Master_Top.png)
+<img src="Simulation_Results/SPI_Master_Top.png" alt="SPI Master Top-Level Waveform" width="800">
 
 ### 7.2 APB Slave Waveform 1
 
