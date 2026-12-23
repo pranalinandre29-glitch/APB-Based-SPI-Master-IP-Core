@@ -1,4 +1,4 @@
-# APB-Based-SPI-Master-IP-Core
+# APB-Based SPI Master IP Core
 
 **A Verilog HDL-based SPI Master IP Core with an AMBA 3 APB Slave Interface.**
 
@@ -38,7 +38,7 @@ The SPI Master IP Core consists of multiple functional blocks integrated through
 
 ### Block Diagram
 
-![Design Architecture](APB_SPI_Master_Block_Diagram.png)
+![APB-Based SPI Master Block Diagram](Design%20Architecture/APB_SPI_Master_Block_Diagram.png)
 
 *Figure 1: Hand-drawn architecture of the APB-Based SPI Master IP Core.*
 
@@ -114,24 +114,29 @@ The simulation test scenario verifies SPI serial data transmission and reception
 
 ### Simulation Waveforms
 
-#### Top-Level Simulation
+#### 6.1 Top-Level Simulation
 
 ![Top Level Waveform](Simulation_Results/SPI_Master_Top.png)
 
-#### APB Bus Transactions
+#### 6.2 APB Bus Transactions
 
-![APB Bus Waveform](Simulation_Results/APB_Slave_1.png)
-![APB Bus Waveform](Simulation_Results/APB_Slave_2.png)
+**APB Slave Waveform 1**
 
-#### Baud Rate Generator
+![APB Bus Waveform 1](Simulation_Results/APB_Slave_1.png)
+
+**APB Slave Waveform 2**
+
+![APB Bus Waveform 2](Simulation_Results/APB_Slave_2.png)
+
+#### 6.3 Baud Rate Generator
 
 ![Baud Generator Waveform](Simulation_Results/baud_generator.png)
 
-#### Shift Register
+#### 6.4 Shift Register
 
 ![Shift Register Waveform](Simulation_Results/Shift_reg.png)
 
-#### Slave Select
+#### 6.5 Slave Select
 
 ![Slave Select Waveform](Simulation_Results/Slave_Select.png)
 
@@ -174,16 +179,19 @@ APB-Based-SPI-Master-IP-Core/
 │   └── SPI_master_tb.v
 │
 ├── Simulation_Results/
-│   └── Simulation waveform screenshots
+│   ├── SPI_Master_Top.png
+│   ├── APB_Slave_1.png
+│   ├── APB_Slave_2.png
+│   ├── baud_generator.png
+│   ├── Shift_reg.png
+│   └── Slave_Select.png
 │
 ├── Design Architecture/
-│   └── Block diagram image
+│   └── APB_SPI_Master_Block_Diagram.png
 │
 ├── Lint_Reports/
-│   └── Lint analysis reports
 │
 ├── Synthesis_Reports/
-│   └── Synthesis reports
 │
 └── README.md
 ```
@@ -203,6 +211,11 @@ APB-Based-SPI-Master-IP-Core/
 - Additional functional test scenarios.
 - Further RTL optimization.
 - Additional synthesis and timing analysis.
+
+## 13. References
+
+1. [AMBA APB Protocol Specification – Arm](https://developer.arm.com/documentation/ihi0024/latest/)
+2. SPI Block Guide V03.06 – Motorola, Document S12SPIV3/D.
 
 ## 14. Author
 
