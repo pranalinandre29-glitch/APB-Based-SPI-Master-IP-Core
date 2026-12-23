@@ -2,8 +2,6 @@
 Design and Implementation of an APB-Based SPI Master IP Core using Verilog HDL
 <div align="center">
 
-**RTL Design | Digital Design | Front-End VLSI**
-
 ![Verilog](https://img.shields.io/badge/HDL-Verilog-blue)
 ![Protocol](https://img.shields.io/badge/Interface-AMBA%20APB-green)
 ![Communication](https://img.shields.io/badge/Protocol-SPI-orange)
