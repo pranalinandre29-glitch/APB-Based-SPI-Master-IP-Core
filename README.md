@@ -1,278 +1,96 @@
-# APB-Based SPI Master IP Core
+<div align="center">
 
-<p align="center">
-  <strong>RTL Design | Verilog HDL | AMBA 3 APB | SPI Protocol</strong>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:0891B2&height=220&section=header&text=PRANALI%20NANDRE&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=RTL%20Design%20%7C%20Functional%20Verification&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Pranali Nandre"/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HDL-Verilog-blue?style=for-the-badge" alt="Verilog HDL">
-  <img src="https://img.shields.io/badge/Interface-AMBA%203%20APB-purple?style=for-the-badge" alt="AMBA APB">
-  <img src="https://img.shields.io/badge/Protocol-SPI-orange?style=for-the-badge" alt="SPI">
-  <img src="https://img.shields.io/badge/Simulation-ModelSim-green?style=for-the-badge" alt="ModelSim">
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Electronics+%26+Telecommunication+Engineer;Front-End+VLSI+Design;Verilog+%7C+SystemVerilog+%7C+APB+%7C+SPI" alt="Typing animation"/>
 
----
+</div>
 
-## 1. Project Overview
+## 👩‍💻 About Me
 
-The **APB-Based SPI Master IP Core** is a Verilog HDL-based digital design that implements an SPI Master with an AMBA 3 APB Slave interface.
+Electronics and Telecommunication Engineering student focused on **Front-End VLSI Design, RTL Development and Functional Verification**. I design modular digital blocks in Verilog and verify them with simulation testbenches.
 
-The APB interface provides a register-based mechanism for configuring and controlling SPI communication. The SPI Master manages serial data transmission and reception with an external SPI Slave device.
+## ⚙️ Technical Skills
 
-The design follows a modular architecture consisting of an APB Slave Interface, SPI Master Controller, Baud Rate Generator, Shift Register, and Slave Select Control.
+<div align="center">
 
-## 2. Project Objectives
+<img src="https://img.shields.io/badge/Verilog-RTL_Design-1D4ED8?style=for-the-badge" alt="Verilog"/>
+<img src="https://img.shields.io/badge/SystemVerilog-Verification-0F766E?style=for-the-badge" alt="SystemVerilog"/>
+<img src="https://img.shields.io/badge/AMBA-APB-0891B2?style=for-the-badge" alt="APB"/>
+<img src="https://img.shields.io/badge/Protocol-SPI-155E75?style=for-the-badge" alt="SPI"/>
+<img src="https://img.shields.io/badge/Synopsys-Design_Compiler-312E81?style=for-the-badge" alt="Design Compiler"/>
+<img src="https://img.shields.io/badge/Synopsys-VC_SpyGlass-581C87?style=for-the-badge" alt="VC SpyGlass"/>
+<img src="https://img.shields.io/badge/Siemens-ModelSim-9D174D?style=for-the-badge" alt="ModelSim"/>
 
-- Design an SPI Master using Verilog HDL.
-- Implement an AMBA 3 APB Slave interface.
-- Provide register-based configuration and control.
-- Generate the SPI clock using a baud rate generator.
-- Support serial data transmission and reception.
-- Develop a modular and structured RTL design.
-- Verify design functionality through simulation.
+<br/><br/>
 
-## 3. Key Features
+<img src="https://skillicons.dev/icons?i=c,linux,git,github,vscode" alt="C, Linux, Git, GitHub, VS Code"/>
 
-- AMBA 3 APB Slave Interface
-- SPI Master Controller
-- Programmable Baud Rate Generator
-- Serial Data Transmission and Reception
-- Configurable Clock Polarity (CPOL)
-- Configurable Clock Phase (CPHA)
-- Configurable Data Bit Order
-- Register-Based Configuration
-- Modular RTL Architecture
-- Functional Simulation using ModelSim
+</div>
 
-## 4. Design Architecture
-
-The SPI Master IP Core consists of the following functional blocks:
-
-1. APB Slave Interface
-2. SPI Master Controller
-3. Baud Rate Generator
-4. Shift Register
-5. Slave Select Control
-
-### 4.1 Block Diagram
-
-<p align="center">
-  <img src="./Design%20Architecture/APB_SPI_Master_Block_Diagram.png" alt="APB-Based SPI Master IP Core Architecture" width="900">
-</p>
-
-<p align="center">
-  <em>Figure 1: APB-Based SPI Master IP Core Block Diagram</em>
-</p>
-
-### 4.2 Functional Block Description
-
-**APB Slave Interface**
-- Receives APB address, control, and data signals.
-- Handles APB read and write transactions.
-- Provides access to internal configuration and status registers.
-
-**SPI Master Controller**
-- Coordinates SPI communication.
-- Controls the operation of the functional blocks.
-- Manages the SPI transfer process.
-
-**Baud Rate Generator**
-- Generates the SPI serial clock according to the programmed baud rate settings.
-
-**Shift Register**
-- Handles serial data shifting.
-- Supports MOSI transmission and MISO reception.
-
-**Slave Select Control**
-- Generates the slave select signal.
-- Controls the selected SPI slave device.
-
-## 5. RTL Design Implementation
-
-The RTL design is divided into five Verilog modules.
-
-| RTL File | Description |
+| Area | Skills |
 |---|---|
-| `APB_slave.v` | APB slave interface |
-| `SPI_master.v` | Top-level SPI Master design |
-| `baud_genrator.v` | Baud rate clock generation |
-| `shift_reg_block.v` | Serial data shifting |
-| `slave_select.v` | Slave selection control |
+| **Digital Design** | Combinational and sequential logic, FSMs, counters, multiplexers, registers |
+| **RTL Design** | Modular Verilog coding, debugging |
+| **Verification** | Testbenches, stimulus generation, functional and code coverage |
+| **Scripting** | TCL, Linux |
 
-## 6. APB Register Interface
+## 🔁 Design Flow
 
-The design uses internal registers for configuration, status monitoring, and data transfer.
-
-| Register | Description |
-|---|---|
-| CR1 | SPI control configuration |
-| CR2 | Additional SPI control configuration |
-| BR | Baud rate configuration |
-| SR | SPI status information |
-| DR | Data transmission and reception |
-
-### 6.1 Control Register 1 (CR1)
-
-- SPIE – SPI Interrupt Enable
-- SPE – SPI Enable
-- SPTIE – SPI Transmit Interrupt Enable
-- MSTR – Master Mode Select
-- CPOL – Clock Polarity
-- CPHA – Clock Phase
-- SSOE – Slave Select Output Enable
-- LSBFE – LSB First Enable
-
-### 6.2 Control Register 2 (CR2)
-
-- MODFEN – Mode Fault Enable
-- BIDIROE – Bidirectional Output Enable
-- SPISWAI – SPI Stop in Wait Mode
-- SPC0 – SPI Pin Control
-
-### 6.3 Baud Rate Register (BR)
-
-- SPPR – Serial Prescaler
-- SPR – Serial Rate
-
-### 6.4 Status Register (SR)
-
-- SPIF – SPI Transfer Complete Flag
-- SPTEF – SPI Transmit Buffer Empty Flag
-- MODF – Mode Fault Flag
-
-### 6.5 Data Register (DR)
-
-The data register is used for SPI data transmission and reception.
-
-## 7. Baud Rate Calculation
-
-The SPI clock frequency is determined by the programmed prescaler and rate values.
-
-\[
-SCLK = \frac{PCLK}{(SPPR+1)\times 2^{(SPR+1)}}
-\]
-
-Where:
-
-- SCLK – SPI Clock
-- PCLK – Peripheral Clock
-- SPPR – Prescaler Value
-- SPR – Rate Value
-
-## 8. Simulation Results
-
-Functional simulation was performed using ModelSim to verify the operation of the APB-Based SPI Master IP Core.
-
-**[View All Simulation Results](./Simulation_Results/)**
-
-## 9. Testbench Development
-
-Individual testbench files are maintained separately to verify the RTL modules.
-
-| Testbench File | Verification Target |
-|---|---|
-| `APB_slave_tb.v` | APB Slave |
-| `SPI_master_tb.v` | SPI Master |
-| `baud_genrator_tb.v` | Baud Rate Generator |
-| `shift_reg_block_tb.v` | Shift Register |
-| `slave_select_tb.v` | Slave Select |
-
-## 10. Lint Analysis
-
-RTL quality checks were performed. The supplied lint management summary reported the following results.
-
-| Stage | Fatal | Errors | Warnings | Infos |
-|---|---:|---:|---:|---:|
-| DESIGN_READ | 0 | 0 | 1 | 0 |
-| LANGUAGE_CHECK | 0 | 0 | 0 | 1 |
-| STRUCTURAL_CHECK | 0 | 0 | 0 | 10 |
-| **Total** | **0** | **0** | **1** | **11** |
-
-### Lint Summary
-
-- No fatal errors reported.
-- No errors reported.
-- One warning reported during DESIGN_READ.
-- Eleven informational messages reported.
-
-The reported warning should be reviewed to determine whether any RTL correction is required.
-
-## 11. Tools and Technologies
-
-| Category | Technology |
-|---|---|
-| Hardware Description Language | Verilog HDL |
-| Bus Interface | AMBA 3 APB |
-| Communication Protocol | SPI |
-| Simulation Tool | ModelSim |
-| RTL Quality Analysis | Lint |
-
-## 12. Repository Structure
-
-```text
-APB-Based-SPI-Master-IP-Core/
-│
-├── Design Architecture/
-│   └── APB_SPI_Master_Block_Diagram.png
-│
-├── RTL/
-│   ├── APB_slave.v
-│   ├── SPI_master.v
-│   ├── baud_genrator.v
-│   ├── shift_reg_block.v
-│   └── slave_select.v
-│
-├── Testbench/
-│   ├── APB_slave_tb.v
-│   ├── SPI_master_tb.v
-│   ├── baud_genrator_tb.v
-│   ├── shift_reg_block_tb.v
-│   └── slave_select_tb.v
-│
-├── Simulation_Results/
-│   ├── APB_Slave_1.png
-│   ├── APB_Slave_2.png
-│   ├── Baud-genrator.png
-│   ├── SPI_Master_Top.png
-│   ├── Shift_reg.png
-│   └── Slave_Select.png
-│
-├── Lint_Reports/
-│
-├── Synthesis_Reports/
-│
-└── README.md
+```mermaid
+flowchart LR
+    A[Specification] --> B[RTL Design] --> C[Simulation] --> D[Lint] --> E[Synthesis]
 ```
 
-## 13. Project Status
+## 🚀 Featured Project
 
-- [x] RTL Design
-- [x] Testbench Development
-- [x] Functional Simulation
-- [x] Simulation Waveform Documentation
-- [x] Design Architecture Documentation
-- [x] Lint Analysis
+### [APB-Based SPI Master IP Core](https://github.com/pranalinandre29-glitch/APB-Based-SPI-Master-IP-Core)
 
-## 14. Future Enhancements
+- SPI Master configured through an AMBA 3 APB slave interface
+- Five 8-bit registers: CR1, CR2, BR, SR, DR
+- Modules: APB slave, baud rate generator, slave select control, shift register
+- Programmable clock divisor, CPOL, CPHA and LSB-first control
+- Simulated in ModelSim
 
-- Advanced SystemVerilog-Based Verification
-- Functional Coverage Analysis
-- Assertions-Based Verification
-- UVM-Based Verification
+## 🎓 Education and Training
 
-## 15. Author
+- **B.Tech, Electronics and Telecommunication Engineering**, DKTE Society's Textile and Engineering Institute, Ichalkaranji
+- **Advanced VLSI Design and Verification Training**, Maven Silicon
 
-**Pranali Nandre**
+## 🏆 Certifications and Achievements
 
-Electronics and Telecommunication Engineering
+- ARM Microcontroller Training, Sunbeam
+- UAS Drone Bootcamp, C-DAC
+- Wadhwani JobReady
+- VLSI SoC Design, Maven Silicon
+- VLSI for Beginners, NIELIT Calicut
+- Government Design Patent: Controlled Fertilizer Dispenser Device
+- Finalist, Vishwakarma Awards (Smart Mobility Prototype)
 
-**GitHub:** [pranalinandre29-glitch](https://github.com/pranalinandre29-glitch)
+## 📊 GitHub Activity
 
-**Project:** APB-Based SPI Master IP Core
+<div align="center">
 
----
+<img src="https://github-stats-extended.vercel.app/api?username=pranalinandre29-glitch&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub stats"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=pranalinandre29-glitch&layout=compact&theme=tokyonight&hide_border=true&size_weight=0.5&count_weight=0.5&hide=html,css,jupyter%20notebook" width="42%" alt="Top languages"/>
 
-<p align="center">
-  <strong>APB-Based SPI Master IP Core</strong><br>
-  <em>Designing, Simulating and Verifying Digital Hardware</em>
-</p>
+<img src="https://streak-stats.demolab.com?user=pranalinandre29-glitch&theme=tokyonight&hide_border=true" width="70%" alt="GitHub streak"/>
+
+<img src="https://raw.githubusercontent.com/pranalinandre29-glitch/pranalinandre29-glitch/output/snake.svg" width="100%" alt="Contribution snake animation"/>
+
+</div>
+
+## 📫 Connect
+
+<div align="center">
+
+<a href="https://github.com/pranalinandre29-glitch"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="mailto:pranalinandre9@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+📍 Bengaluru, Karnataka, India
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,100:020617&height=120&section=footer" width="100%" alt="Footer"/>
+
+**THINK • DESIGN • DEVELOP • VERIFY**
+
+</div>
