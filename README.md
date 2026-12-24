@@ -1,96 +1,193 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:0891B2&height=220&section=header&text=PRANALI%20NANDRE&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=RTL%20Design%20%7C%20Functional%20Verification&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Pranali Nandre"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:082F49,60:164E63,100:0891B2&height=240&section=header&text=PRANALI%20NANDRE&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=FRONT-END%20VLSI%20%7C%20RTL%20DESIGN%20%7C%20VERIFICATION&descSize=15&descAlignY=57&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,25:082F49,60:164E63,100:0891B2\&height=240\&section=header\&text=PRANALI%20NANDRE\&fontSize=46\&fontColor=FFFFFF\&fontAlignY=36\&desc=FRONT-END%20VLSI%20%7C%20RTL%20DESIGN%20%7C%20VERIFICATION\&descSize=15\&descAlignY=57\&animation=fadeIn)" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Electronics+%26+Telecommunication+Engineer;Front-End+VLSI+Design;Verilog+%7C+SystemVerilog+%7C+APB+%7C+SPI" alt="Typing animation"/>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Electronics+%26+Telecommunication+Engineer;RTL+Design+with+Verilog+HDL;SystemVerilog+%7C+Functional+Verification;APB+%7C+SPI+%7C+Digital+Design;Learning+%7C+Designing+%7C+Verifying](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=2800\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=750\&lines=Electronics+%26+Telecommunication+Engineer;RTL+Design+with+Verilog+HDL;SystemVerilog+%7C+Functional+Verification;APB+%7C+SPI+%7C+Digital+Design;Learning+%7C+Designing+%7C+Verifying)" />
 
-</div>
+\<br/>
 
-## 👩‍💻 About Me
+\<img src="[https://img.shields.io/badge/DOMAIN-FRONT--END%20VLSI-0891B2?style=for-the-badge](https://img.shields.io/badge/DOMAIN-FRONT--END%20VLSI-0891B2?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/HDL-VERILOG%20%7C%20SYSTEMVERILOG-164E63?style=for-the-badge](https://img.shields.io/badge/HDL-VERILOG%20%7C%20SYSTEMVERILOG-164E63?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/FOCUS-RTL%20%26%20VERIFICATION-1D4ED8?style=for-the-badge](https://img.shields.io/badge/FOCUS-RTL%20%26%20VERIFICATION-1D4ED8?style=for-the-badge)"/>
 
-Electronics and Telecommunication Engineering student focused on **Front-End VLSI Design, RTL Development and Functional Verification**. I design modular digital blocks in Verilog and verify them with simulation testbenches.
+\<br/>\<br/>
 
-## ⚙️ Technical Skills
+\<a href="[https://github.com/pranalinandre29-glitch](https://github.com/pranalinandre29-glitch)">
+\<img src="[https://komarev.com/ghpvc/?username=pranalinandre29-glitch&label=PROFILE%20VIEWS&color=0891b2&style=flat](https://komarev.com/ghpvc/?username=pranalinandre29-glitch\&label=PROFILE%20VIEWS\&color=0891b2\&style=flat)" alt="Profile views"/>
+\</a>
 
-<div align="center">
+\</div>
 
-<img src="https://img.shields.io/badge/Verilog-RTL_Design-1D4ED8?style=for-the-badge" alt="Verilog"/>
-<img src="https://img.shields.io/badge/SystemVerilog-Verification-0F766E?style=for-the-badge" alt="SystemVerilog"/>
-<img src="https://img.shields.io/badge/AMBA-APB-0891B2?style=for-the-badge" alt="APB"/>
-<img src="https://img.shields.io/badge/Protocol-SPI-155E75?style=for-the-badge" alt="SPI"/>
-<img src="https://img.shields.io/badge/Synopsys-Design_Compiler-312E81?style=for-the-badge" alt="Design Compiler"/>
-<img src="https://img.shields.io/badge/Synopsys-VC_SpyGlass-581C87?style=for-the-badge" alt="VC SpyGlass"/>
-<img src="https://img.shields.io/badge/Siemens-ModelSim-9D174D?style=for-the-badge" alt="ModelSim"/>
+---
 
-<br/><br/>
+## 01. Professional Summary
 
-<img src="https://skillicons.dev/icons?i=c,linux,git,github,vscode" alt="C, Linux, Git, GitHub, VS Code"/>
+Electronics and Telecommunication Engineering student focused on **Front-End VLSI Design, RTL Development, and Functional Verification**.
 
-</div>
+Interested in designing modular digital hardware using Verilog HDL and SystemVerilog, understanding digital architectures, developing simulation testbenches, and analyzing design behavior.
 
-| Area | Skills |
-|---|---|
-| **Digital Design** | Combinational and sequential logic, FSMs, counters, multiplexers, registers |
-| **RTL Design** | Modular Verilog coding, debugging |
-| **Verification** | Testbenches, stimulus generation, functional and code coverage |
-| **Scripting** | TCL, Linux |
+Currently building technical expertise in:
 
-## 🔁 Design Flow
+- RTL design and digital logic implementation
+- Verilog HDL and SystemVerilog
+- Functional verification and testbench development
+- APB and SPI communication protocols
+- Simulation, debugging, and lint analysis
+- ASIC design flow fundamentals
+
+## 02. Technical Expertise
+
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/VERILOG-RTL%20CODING-1D4ED8?style=for-the-badge](https://img.shields.io/badge/VERILOG-RTL%20CODING-1D4ED8?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/SYSTEMVERILOG-VERIFICATION-0F766E?style=for-the-badge](https://img.shields.io/badge/SYSTEMVERILOG-VERIFICATION-0F766E?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/APB-AMBA%20BUS-155E75?style=for-the-badge](https://img.shields.io/badge/APB-AMBA%20BUS-155E75?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/SPI-SERIAL%20PROTOCOL-312E81?style=for-the-badge](https://img.shields.io/badge/SPI-SERIAL%20PROTOCOL-312E81?style=for-the-badge)"/>
+
+\</div>
+
+| Technical Area          | Skills                                                                        |
+| ----------------------- | ----------------------------------------------------------------------------- |
+| HDL Languages           | Verilog HDL, SystemVerilog                                                    |
+| Digital Design          | Combinational Logic, Sequential Logic, FSM, Counters, Registers, Multiplexers |
+| RTL Design              | Modular RTL Coding, Design Debugging                                          |
+| Functional Verification | Testbench Development, Stimulus Generation, Functional Coverage               |
+| Code Analysis           | Code Coverage, Lint Analysis                                                  |
+| Protocols               | AMBA APB, SPI                                                                 |
+| EDA Tools               | Synopsys Design Compiler, Synopsys VC SpyGlass, ModelSim                      |
+| Programming & Tools     | C, TCL, Linux, Git, GitHub                                                    |
+
+## 03. EDA Tools & Technologies
+
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/Verilog-HDL-1D4ED8?style=flat-square](https://img.shields.io/badge/Verilog-HDL-1D4ED8?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/SystemVerilog-HDL-0F766E?style=flat-square](https://img.shields.io/badge/SystemVerilog-HDL-0F766E?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Design%20Compiler-Synopsys-312E81?style=flat-square](https://img.shields.io/badge/Design%20Compiler-Synopsys-312E81?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/VC%20SpyGlass-Synopsys-581C87?style=flat-square](https://img.shields.io/badge/VC%20SpyGlass-Synopsys-581C87?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/ModelSim-Siemens-9D174D?style=flat-square](https://img.shields.io/badge/ModelSim-Siemens-9D174D?style=flat-square)"/>
+
+\<br/>\<br/>
+
+\<img src="[https://skillicons.dev/icons?i=c,linux,git,github,vscode](https://skillicons.dev/icons?i=c,linux,git,github,vscode)" />
+
+\</div>
+
+## 04. RTL Design & Verification Flow
+
+\<div align="center">
 
 ```mermaid
-flowchart LR
-    A[Specification] --> B[RTL Design] --> C[Simulation] --> D[Lint] --> E[Synthesis]
+flowchart TD
+    A["Design Specification"] --> B["Architecture & Block Design"]
+    B --> C["RTL Coding - Verilog"]
+    C --> D["Simulation & Debugging"]
+    D --> E["Functional Verification"]
+    E --> F["Lint Analysis"]
+    F --> G["Synthesis"]
 ```
 
-## 🚀 Featured Project
+\</div>
 
-### [APB-Based SPI Master IP Core](https://github.com/pranalinandre29-glitch/APB-Based-SPI-Master-IP-Core)
+## 05. Featured VLSI Project
 
-- SPI Master configured through an AMBA 3 APB slave interface
-- Five 8-bit registers: CR1, CR2, BR, SR, DR
-- Modules: APB slave, baud rate generator, slave select control, shift register
-- Programmable clock divisor, CPOL, CPHA and LSB-first control
-- Simulated in ModelSim
+### APB-Based SPI Master IP Core
 
-## 🎓 Education and Training
+\<a href="[https://github.com/pranalinandre29-glitch/APB-Based-SPI-Master-IP-Core](https://github.com/pranalinandre29-glitch/APB-Based-SPI-Master-IP-Core)">
+\<img src="[https://img.shields.io/badge/VIEW%20PROJECT-GITHUB-0891B2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20PROJECT-GITHUB-0891B2?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-- **B.Tech, Electronics and Telecommunication Engineering**, DKTE Society's Textile and Engineering Institute, Ichalkaranji
-- **Advanced VLSI Design and Verification Training**, Maven Silicon
+**Project Domain:** Digital Design | RTL Development | Serial Communication
 
-## 🏆 Certifications and Achievements
+**Project Overview**
 
-- ARM Microcontroller Training, Sunbeam
-- UAS Drone Bootcamp, C-DAC
+Designed an SPI Master IP core configured through an AMBA 3 APB slave interface. The design is organized into separate RTL modules for control, baud-rate generation, data shifting, and slave selection.
+
+**Key Design Features**
+
+- APB slave interface for register-based configuration.
+- Five 8-bit registers: CR1, CR2, BR, SR, and DR.
+- Separate baud-rate generator.
+- Shift-register block for serial data transfer.
+- Slave-select control logic.
+- Programmable clock divisor, CPOL, CPHA, and LSB-first control.
+
+**RTL Module Organization**
+
+```text
+APB-Based-SPI-Master-IP-Core/
+│
+├── APB_slave.v
+├── SPI_master.v
+├── baud_genrator.v
+├── shift_reg_block.v
+└── slave_select.v
+```
+
+**Tools:** Verilog HDL | ModelSim
+
+**Design Focus:** Modular RTL implementation, APB register interface, SPI control, and simulation.
+
+## 06. Education & Professional Training
+
+**Bachelor of Technology – Electronics and Telecommunication Engineering**
+
+DKTE Society's Textile and Engineering Institute, Ichalkaranji
+
+**Advanced VLSI Design & Verification Training**
+
+Maven Silicon
+
+## 07. Certifications & Achievements
+
+- ARM Microcontroller Training – Sunbeam
+- UAS Drone Bootcamp – C-DAC
 - Wadhwani JobReady
-- VLSI SoC Design, Maven Silicon
-- VLSI for Beginners, NIELIT Calicut
-- Government Design Patent: Controlled Fertilizer Dispenser Device
-- Finalist, Vishwakarma Awards (Smart Mobility Prototype)
+- VLSI SoC Design – Maven Silicon
+- VLSI for Beginners – NIELIT Calicut
+- Government Design Patent – Controlled Fertilizer Dispenser Device
+- Finalist – Vishwakarma Awards, Smart Mobility Prototype
 
-## 📊 GitHub Activity
+## 08. GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=pranalinandre29-glitch&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub stats"/>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=pranalinandre29-glitch&layout=compact&theme=tokyonight&hide_border=true&size_weight=0.5&count_weight=0.5&hide=html,css,jupyter%20notebook" width="42%" alt="Top languages"/>
+\<img src="[https://github-readme-stats.vercel.app/api?username=pranalinandre29-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=pranalinandre29-glitch\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" width="48%" alt="GitHub statistics"/>
 
-<img src="https://streak-stats.demolab.com?user=pranalinandre29-glitch&theme=tokyonight&hide_border=true" width="70%" alt="GitHub streak"/>
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pranalinandre29-glitch&layout=compact&theme=tokyonight&hide_border=true&langs_count=10](https://github-readme-stats.vercel.app/api/top-langs/?username=pranalinandre29-glitch\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=10)" width="42%" alt="Most used languages"/>
 
-<img src="https://raw.githubusercontent.com/pranalinandre29-glitch/pranalinandre29-glitch/output/snake.svg" width="100%" alt="Contribution snake animation"/>
+\<br/>\<br/>
 
-</div>
+\<img src="[https://streak-stats.demolab.com?user=pranalinandre29-glitch&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=pranalinandre29-glitch\&theme=tokyonight\&hide_border=true)" width="70%" alt="GitHub contribution streak"/>
 
-## 📫 Connect
+\</div>
 
-<div align="center">
+## 09. Contribution Activity
 
-<a href="https://github.com/pranalinandre29-glitch"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<a href="mailto:pranalinandre9@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=pranalinandre29-glitch&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=pranalinandre29-glitch\&bg_color=0d1117\&color=22d3ee\&line=0891b2\&point=ffffff\&area=true\&hide_border=true)" width="100%" alt="GitHub contribution activity"/>
+
+\</div>
+
+## 10. Connect
+
+\<div align="center">
+
+\<a href="[https://github.com/pranalinandre29-glitch](https://github.com/pranalinandre29-glitch)"> \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge\&logo=github)"/> \</a>
+
+\<a href="mailto\:pranalinandre9\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
 
 📍 Bengaluru, Karnataka, India
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,100:020617&height=120&section=footer" width="100%" alt="Footer"/>
+\<br/>
 
-**THINK • DESIGN • DEVELOP • VERIFY**
+**THINK → DESIGN → DEVELOP → VERIFY**
 
-</div>
+*Building reliable digital designs through continuous learning and engineering.*
+
+\</div>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:082F49,100:020617&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0891B2,50:082F49,100:020617\&height=130\&section=footer)" width="100%"/>
