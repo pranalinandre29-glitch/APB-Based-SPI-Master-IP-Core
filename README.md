@@ -159,65 +159,23 @@ Where:
 - SPPR – Prescaler Value
 - SPR – Rate Value
 
-## 8. Simulation and Waveform Analysis
+## 8. Simulation Results
 
-Functional simulation was performed using ModelSim. The following waveforms document the operation of the top-level design and individual functional blocks.
+Functional simulation was performed using ModelSim to verify the operation of the APB-Based SPI Master IP Core.
 
-### 8.1 Top-Level SPI Master Simulation
-
-<p align="center">
-  <img src="./Simulation_Results/SPI_Master_Top.png" alt="SPI Master Top-Level Waveform" width="950">
-</p>
-
-<p align="center"><em>Figure 2: SPI Master Top-Level Simulation</em></p>
-
----
-
-### 8.2 APB Slave Interface – Waveform 1
+### Top-Level SPI Master Waveform
 
 <p align="center">
-  <img src="./Simulation_Results/APB_Slave_1.png" alt="APB Slave Waveform 1" width="950">
+  <img src="./Simulation_Results/SPI_Master_Top.png" alt="SPI Master Top-Level Simulation" width="850">
 </p>
 
-<p align="center"><em>Figure 3: APB Slave Interface Simulation 1</em></p>
+<p align="center"><em>Top-Level SPI Master Simulation</em></p>
 
-### 8.3 APB Slave Interface – Waveform 2
+**Additional Simulation Waveforms:**  
+[View All Simulation Results](./Simulation_Results/)
 
-<p align="center">
-  <img src="./Simulation_Results/APB_Slave_2.png" alt="APB Slave Waveform 2" width="950">
-</p>
 
-<p align="center"><em>Figure 4: APB Slave Interface Simulation 2</em></p>
 
----
-
-### 8.4 Baud Rate Generator Simulation
-
-<p align="center">
-  <img src="./Simulation_Results/Baud-genrator.png" alt="Baud Rate Generator Waveform" width="950">
-</p>
-
-<p align="center"><em>Figure 5: Baud Rate Generator Simulation</em></p>
-
----
-
-### 8.5 Shift Register Simulation
-
-<p align="center">
-  <img src="./Simulation_Results/Shift_reg.png" alt="Shift Register Waveform" width="950">
-</p>
-
-<p align="center"><em>Figure 6: Shift Register Simulation</em></p>
-
----
-
-### 8.6 Slave Select Simulation
-
-<p align="center">
-  <img src="./Simulation_Results/Slave_Select.png" alt="Slave Select Waveform" width="950">
-</p>
-
-<p align="center"><em>Figure 7: Slave Select Simulation</em></p>
 
 ## 9. Testbench Development
 
