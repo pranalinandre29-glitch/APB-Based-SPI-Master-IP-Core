@@ -163,19 +163,7 @@ Where:
 
 Functional simulation was performed using ModelSim to verify the operation of the APB-Based SPI Master IP Core.
 
-### Top-Level SPI Master Waveform
-
-<p align="center">
-  <img src="./Simulation_Results/SPI_Master_Top.png" alt="SPI Master Top-Level Simulation" width="850">
-</p>
-
-<p align="center"><em>Top-Level SPI Master Simulation</em></p>
-
-**Additional Simulation Waveforms:**  
-[View All Simulation Results](./Simulation_Results/)
-
-
-
+**[View All Simulation Results](./Simulation_Results/)**
 
 ## 9. Testbench Development
 
